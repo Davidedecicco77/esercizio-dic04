@@ -4,17 +4,17 @@ public class CalendarioCorso {
 
 	public static void main(String[] args) {
 		
-		int giorno = 15;
-		String mese = "ottobre";
+		int giorno = 5;
+		String mese = "novembre";
 		String risultato;
 		
 		switch(mese) {
 		
 		case "ottobre": 
-			if (giorno < 0 || giorno > 30) 
+			if (giorno < 0 || giorno > 31) 
 				risultato = "Giorno non valido";
 			else
-			risultato = "Corso non avviato";
+			risultato = "Corso non ancora avviato";
 			break;
 			
 		case "novembre": 
@@ -40,15 +40,13 @@ public class CalendarioCorso {
 			else if (giorno <= 23)
 				risultato = "Java";
 			else 
-				risultato = "Corso non presente";
+				risultato = "Festivi";
 			break;
 			
 		case "gennaio":
 			if (giorno < 0 || giorno > 31)
 				risultato = "Giorno non valido";
-			else if (giorno <= 5)
-				risultato = "Corso non presente";
-			else if (giorno == 6)
+			else if (giorno <= 6)
 				risultato = "Festivi";
 			else if (giorno <= 10)
 				risultato = "Java";
@@ -75,21 +73,45 @@ public class CalendarioCorso {
 		case "marzo":
 			if (giorno < 0 || giorno > 31)
 				risultato = "Giorno non valido";
+			else 
+				risultato = "Corso non presente";
+				break;
+				
 		case "aprile":
 			if (giorno < 0 || giorno > 30)
 				risultato = "Giorno non valido";
+			else 
+				risultato = "Corso non presente";
+				break;
+				
 		case "maggio":
 			if (giorno < 0 || giorno > 31)
 				risultato = "Giorno non valido";
+			else 
+				risultato = "Corso non presente";
+				break;
+				
 		case "giugno":
 			if (giorno < 0 || giorno > 30)
 				risultato = "Giorno non valido";
+			else 
+				risultato = "Corso non presente";
+				break;
+				
 		case "luglio":
 			if (giorno < 0 || giorno > 31)
 				risultato = "Giorno non valido";
+			else 
+				risultato = "Corso non presente";
+				break;
+				
 		case "agosto":
 			if (giorno < 0 || giorno > 31)
 				risultato = "Giorno non valido";
+			else 
+				risultato = "Corso non presente";
+				break;
+				
 		case "settembre":
 			if (giorno < 0 || giorno > 30)
 				risultato = "Giorno non valido";
