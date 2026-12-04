@@ -4,13 +4,16 @@ public class CalendarioCorso {
 
 	public static void main(String[] args) {
 		
-		int giorno = 9;
-		String mese = "gennaio";
+		int giorno = 15;
+		String mese = "ottobre";
 		String risultato;
 		
 		switch(mese) {
 		
 		case "ottobre": 
+			if (giorno < 0 || giorno > 30) 
+				risultato = "Giorno non valido";
+			else
 			risultato = "Corso non avviato";
 			break;
 			
@@ -91,7 +94,7 @@ public class CalendarioCorso {
 			if (giorno < 0 || giorno > 30)
 				risultato = "Giorno non valido";
 			else 
-			risultato = "Corso terminato";
+			risultato = "Corso non presente";
 			break;
 			
 			default:
